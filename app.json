@@ -1,0 +1,33 @@
+{
+  "id": "noisedash",
+  "recipe": "noisedash-v1",
+  "version": "0.8.0.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-noisedash#readme",
+  "official": "https://github.com/kaythomas0/noisedash",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "Noisedash",
+      "auth": "Kay Thomas and contributors",
+      "descript": "Mix colored noise and your own sounds in your browser, then save the mix as a preset.",
+      "important": "Open port 19209 on a trusted network. The first account becomes the administrator.",
+      "release_note": "Initial TOS package for Noisedash 0.8.0."
+    },
+    "zh-cn": {
+      "name": "Noisedash",
+      "auth": "Kay Thomas 与贡献者",
+      "descript": "在浏览器中混合彩色噪声和自己的音频，并保存为预设。",
+      "important": "请在可信网络使用 19209 端口。首次创建的账号为管理员。",
+      "release_note": "首次发布 Noisedash 0.8.0 的 TOS 安装包。"
+    },
+    "zh-hk": {
+      "name": "Noisedash",
+      "auth": "Kay Thomas 與貢獻者",
+      "descript": "在瀏覽器中混合彩色噪音和自己的聲音，並儲存為預設。",
+      "important": "請於可信網絡使用 19209 連接埠。首次建立的帳戶為管理員。",
+      "release_note": "首次發佈 Noisedash 0.8.0 的 TOS 安裝套件。"
+    }
+  }
+}
